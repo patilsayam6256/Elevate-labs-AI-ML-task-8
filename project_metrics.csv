@@ -1,0 +1,12 @@
+Metric,Value
+Total Customers,200
+Optimal K Selected,5
+Overall Silhouette Score,0.4166
+Silhouette Range (Min),-0.0936
+Silhouette Range (Max),0.6640
+Best Cluster,Cluster 2 (Rich High Spenders)
+Best Cluster Silhouette,0.5362
+PCA Variance Explained,77.57%
+Algorithm,K-Means with k-means++
+Features Used,"Age, Annual Income, Spending Score"
+Data Preprocessing,StandardScaler Normalization
